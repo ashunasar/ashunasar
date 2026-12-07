@@ -124,25 +124,25 @@ Sunday                   12829 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     14 hrs 25 mins      ██████████████░░░░░░░░░░░   56.80 % 
-YAML                     3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
-TypeScript               2 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-Markdown                 2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
-JSON                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Dart                     6 hrs 57 mins       ███████████░░░░░░░░░░░░░░   45.42 % 
+YAML                     2 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+Markdown                 2 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+TypeScript               2 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+JSON                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 37 mins      █████████████████░░░░░░░░   69.37 % 
-VS Code                  7 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   30.63 % 
+Claude Code              9 hrs 56 mins       ████████████████░░░░░░░░░   64.95 % 
+VS Code                  5 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   35.05 % 
 
 🐱‍💻 Projects: 
-alignmates               18 hrs 15 mins      ██████████████████░░░░░░░   71.90 % 
-alignmates_backend       3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
-digi_rep_app             3 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-alignmates_website       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-rust                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+alignmates               8 hrs 47 mins       ██████████████░░░░░░░░░░░   57.45 % 
+digi_rep_app             3 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   21.63 % 
+alignmates_backend       3 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   20.86 % 
+alignmates_website       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+rust                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      25 hrs 24 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 20:51:57 UTC
+ Last Updated on 07/12/2026 08:41:47 UTC
 <!--END_SECTION:waka-->
 
 <br />
