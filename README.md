@@ -124,25 +124,25 @@ Sunday                   12829 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     2 hrs 50 mins       █████████░░░░░░░░░░░░░░░░   35.04 % 
-Rust                     2 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   27.79 % 
-Markdown                 1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-Swift                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
-YAML                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Dart                     2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   30.43 % 
+Rust                     2 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
+Markdown                 1 hr 51 mins        █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
+Swift                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+Python                   29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 17 mins       █████████████░░░░░░░░░░░░   52.92 % 
-VS Code                  3 hrs 49 mins       ████████████░░░░░░░░░░░░░   47.08 % 
+Claude Code              5 hrs 9 mins        ██████████████░░░░░░░░░░░   55.22 % 
+VS Code                  4 hrs 10 mins       ███████████░░░░░░░░░░░░░░   44.78 % 
 
 🐱‍💻 Projects: 
-digi_rep_app             2 hrs 12 mins       ███████░░░░░░░░░░░░░░░░░░   27.25 % 
-alignmates               2 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   26.21 % 
-iPhoneGamepad            1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-secret_number            1 hr 8 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-rust-again               56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+digi_rep_app             2 hrs 12 mins       ██████░░░░░░░░░░░░░░░░░░░   23.66 % 
+alignmates               2 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
+iPhoneGamepad            1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+secret_number            1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
+first_video_project      1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
 
 💻 Operating System: 
-Mac                      8 hrs 6 mins        █████████████████████████   100.00 % 
+Mac                      9 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 04:48:59 UTC
+ Last Updated on 14/12/2026 04:02:46 UTC
 <!--END_SECTION:waka-->
 
 <br />
