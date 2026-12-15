@@ -95,7 +95,7 @@ Off the clock, I'm a part-time stand-up comedian. Debugging in production taught
 Generated automatically from my WakaTime account by [a scheduled GitHub Action](.github/workflows/waka-readme.yml). Nothing in this section is hand-written.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C602%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C604%20hrs%2012%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -103,13 +103,13 @@ Generated automatically from my WakaTime account by [a scheduled GitHub Action](
 🌞 Morning                10094 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
 🌆 Daytime                20234 commits       ███████░░░░░░░░░░░░░░░░░░   27.60 % 
 🌃 Evening                26021 commits       █████████░░░░░░░░░░░░░░░░   35.50 % 
-🌙 Night                  16950 commits       ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
+🌙 Night                  16953 commits       ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday                   10526 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Tuesday                  10312 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+Tuesday                  10315 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
 Wednesday                9799 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
 Thursday                 9510 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
 Friday                   8538 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
@@ -124,25 +124,25 @@ Sunday                   12829 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   30.43 % 
-Rust                     2 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
-Markdown                 1 hr 51 mins        █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
-Swift                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
-Python                   29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Dart                     6 hrs 13 mins       ████████████░░░░░░░░░░░░░   47.21 % 
+Rust                     2 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
+Markdown                 2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+Swift                    40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+YAML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 9 mins        ██████████████░░░░░░░░░░░   55.22 % 
-VS Code                  4 hrs 10 mins       ███████████░░░░░░░░░░░░░░   44.78 % 
+Claude Code              9 hrs 8 mins        █████████████████░░░░░░░░   69.25 % 
+VS Code                  4 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.75 % 
 
 🐱‍💻 Projects: 
-digi_rep_app             2 hrs 12 mins       ██████░░░░░░░░░░░░░░░░░░░   23.66 % 
-alignmates               2 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
-iPhoneGamepad            1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-secret_number            1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
-first_video_project      1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
+alignmates               6 hrs 45 mins       █████████████░░░░░░░░░░░░   51.19 % 
+iPhoneGamepad            1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
+secret_number            1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+digi_rep_app             1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+first_video_project      1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
 
 💻 Operating System: 
-Mac                      9 hrs 20 mins       █████████████████████████   100.00 % 
+Mac                      13 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 04:02:46 UTC
+ Last Updated on 15/12/2026 10:21:05 UTC
 <!--END_SECTION:waka-->
 
 <br />
