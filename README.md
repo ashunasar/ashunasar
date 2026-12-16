@@ -95,26 +95,26 @@ Off the clock, I'm a part-time stand-up comedian. Debugging in production taught
 Generated automatically from my WakaTime account by [a scheduled GitHub Action](.github/workflows/waka-readme.yml). Nothing in this section is hand-written.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C604%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C608%20hrs%2056%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                10094 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
-🌆 Daytime                20234 commits       ███████░░░░░░░░░░░░░░░░░░   27.60 % 
-🌃 Evening                26021 commits       █████████░░░░░░░░░░░░░░░░   35.50 % 
-🌙 Night                  16953 commits       ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
+🌞 Morning                10309 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+🌆 Daytime                20655 commits       ███████░░░░░░░░░░░░░░░░░░   27.61 % 
+🌃 Evening                26554 commits       █████████░░░░░░░░░░░░░░░░   35.50 % 
+🌙 Night                  17287 commits       ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   10526 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Tuesday                  10315 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Wednesday                9799 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Thursday                 9510 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-Friday                   8538 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-Saturday                 11785 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-Sunday                   12829 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+Monday                   10724 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
+Tuesday                  10547 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
+Wednesday                10013 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
+Thursday                 9723 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Friday                   8711 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+Saturday                 12002 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
+Sunday                   13085 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
 ```
 
 
@@ -124,25 +124,25 @@ Sunday                   12829 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     6 hrs 13 mins       ████████████░░░░░░░░░░░░░   47.21 % 
-Rust                     2 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
-Markdown                 2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Swift                    40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
-YAML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Dart                     9 hrs 30 mins       █████████████░░░░░░░░░░░░   51.30 % 
+Rust                     3 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   18.55 % 
+Markdown                 1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+Other                    54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+YAML                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 8 mins        █████████████████░░░░░░░░   69.25 % 
-VS Code                  4 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.75 % 
+Claude Code              10 hrs 39 mins      ██████████████░░░░░░░░░░░   57.55 % 
+VS Code                  7 hrs 51 mins       ███████████░░░░░░░░░░░░░░   42.45 % 
 
 🐱‍💻 Projects: 
-alignmates               6 hrs 45 mins       █████████████░░░░░░░░░░░░   51.19 % 
-iPhoneGamepad            1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-secret_number            1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
-digi_rep_app             1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
-first_video_project      1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+alignmates               10 hrs 34 mins      ██████████████░░░░░░░░░░░   57.08 % 
+digi_rep_app             2 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+rust-again               2 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+secret_number            1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+first_video_project      1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
 
 💻 Operating System: 
-Mac                      13 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Shell                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 10:21:05 UTC
+ Last Updated on 16/12/2026 06:10:28 UTC
 <!--END_SECTION:waka-->
 
 <br />
