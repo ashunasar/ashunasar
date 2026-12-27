@@ -124,25 +124,25 @@ Sunday                   13349 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     10 hrs 52 mins      ██████████████░░░░░░░░░░░   55.48 % 
-YAML                     2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
-Swift                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
-Markdown                 1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
-Image (svg)              32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Dart                     10 hrs 52 mins      █████████████░░░░░░░░░░░░   51.36 % 
+YAML                     2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
+Swift                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
+Rust                     1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
+Markdown                 1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 24 mins      ██████████████████░░░░░░░   73.50 % 
-VS Code                  5 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   26.50 % 
+Claude Code              14 hrs 24 mins      █████████████████░░░░░░░░   68.05 % 
+VS Code                  6 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   31.95 % 
 
 🐱‍💻 Projects: 
-alignmates               13 hrs 55 mins      ██████████████████░░░░░░░   71.07 % 
-personal_alarm           3 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-alignmates_website       1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
-rust-again               13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
-digi_rep_app             12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+alignmates               13 hrs 55 mins      ████████████████░░░░░░░░░   65.79 % 
+personal_alarm           3 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
+rust-again               1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+alignmates_website       1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
+digi_rep_app             12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 
 💻 Operating System: 
-Mac                      19 hrs 35 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 17:56:22 UTC
+ Last Updated on 27/12/2026 06:09:43 UTC
 <!--END_SECTION:waka-->
 
 <br />
