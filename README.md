@@ -95,7 +95,7 @@ Off the clock, I'm a part-time stand-up comedian. Debugging in production taught
 Generated automatically from my WakaTime account by [a scheduled GitHub Action](.github/workflows/waka-readme.yml). Nothing in this section is hand-written.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C637%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C638%20hrs%2057%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -124,25 +124,25 @@ Sunday                   13355 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Dart                     11 hrs 50 mins      █████████████░░░░░░░░░░░░   51.65 % 
-YAML                     2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
-Rust                     2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Swift                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-Markdown                 1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Dart                     12 hrs 40 mins      ████████████░░░░░░░░░░░░░   48.24 % 
+Rust                     4 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+YAML                     2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
+Swift                    2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+Markdown                 1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 57 mins      ████████████████░░░░░░░░░   65.29 % 
-VS Code                  7 hrs 57 mins       █████████░░░░░░░░░░░░░░░░   34.71 % 
+Claude Code              14 hrs 5 mins       █████████████░░░░░░░░░░░░   53.61 % 
+VS Code                  12 hrs 11 mins      ████████████░░░░░░░░░░░░░   46.39 % 
 
 🐱‍💻 Projects: 
-alignmates               15 hrs 14 mins      █████████████████░░░░░░░░   66.50 % 
-personal_alarm           3 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
-rust-again               2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-alignmates_website       1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
-alignmates_backend       14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+alignmates               16 hrs 14 mins      ███████████████░░░░░░░░░░   61.75 % 
+rust-again               4 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
+personal_alarm           2 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+alignmates_website       1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+alignmates_backend       54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
 
 💻 Operating System: 
-Mac                      22 hrs 55 mins      █████████████████████████   100.00 % 
+Mac                      26 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Dart** 
@@ -158,7 +158,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 07:06:29 UTC
+ Last Updated on 28/12/2026 22:50:00 UTC
 <!--END_SECTION:waka-->
 
 <br />
